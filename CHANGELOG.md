@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added
 
+- GitHub Actions CI (`.github/workflows/ci.yml`): Pint, PHPUnit on PHP 8.2 to 8.4 (stable and lowest dependencies) and `composer audit`.
 - EN16931 / UBL 2.1 validation:
   - `En16931Validator` validates against the bundled official UBL 2.1 Invoice XSD
     plus core cross-field business rules (BR-B-02, BR-CO-04, BR-CO-13, BR-CO-15,
